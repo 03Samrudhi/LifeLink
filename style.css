@@ -1,0 +1,109 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff7f7;
+    color: #333;
+}
+
+header {
+    background: #b5122b;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #b5122b, #ed5267);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+.btn, button {
+    display: inline-block;
+    background: white;
+    color: #b5122b;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.secondary {
+    background: #790d20;
+    color: white;
+}
+
+.search, .register {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #b5122b;
+}
+
+input, select {
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 220px;
+}
+
+button {
+    background: #b5122b;
+    color: white;
+}
+
+#results, #message {
+    margin-top: 20px;
+}
+
+.donor {
+    background: white;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 350px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+footer {
+    background: #790d20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer small {
+    display: block;
+    margin-top: 8px;
+}
